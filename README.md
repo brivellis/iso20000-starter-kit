@@ -1,6 +1,6 @@
 # ISO/IEC 20000-1 SMS Starter Kit — Brivellis
 
-Free starting set of 17 files (v1.2): templates and worked examples for an ISO/IEC 20000-1:2018 (incl. Amd 1:2024) service management system.
+Free starting set of 19 files (v1.3): templates and worked examples for an ISO/IEC 20000-1:2018 (incl. Amd 1:2024) service management system, plus day-to-day IT Service Operations Registers (file 10, with a worked example 10b).
 
 Download, details and licence: https://brivellis.com/resources/iso-20000-starter-kit/
 
